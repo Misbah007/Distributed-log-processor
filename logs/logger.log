@@ -1,0 +1,137 @@
+2026-03-17 09:04:29 | INFO | Logger service initialized
+2026-03-17 09:04:29 | INFO | Log level set to: INFO
+2026-03-17 09:04:29 | INFO | Log frequency: 5.0 seconds
+2026-03-17 09:04:29 | INFO | Logging to file: /logs/logger.log
+2026-03-17 09:04:29 | INFO | Log rotation size: 1.0 MB
+2026-03-17 09:04:29 | INFO | System started successfully
+2026-03-17 09:04:29 | INFO | Processing incoming data batch
+2026-03-17 09:04:29 | WARNING | High memory usage detected (85%)
+2026-03-17 09:04:29 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:04:29 | INFO | Web server started at http://0.0.0.0:8080
+2026-03-17 09:04:34 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:04:37 | INFO | Data processing completed in 1.2 seconds
+2026-03-17 09:04:39 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:04:44 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:04:49 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:04:53 | INFO | Data processing completed in 1.2 seconds
+2026-03-17 09:04:54 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:12 | INFO | Logger service initialized
+2026-03-17 09:05:12 | INFO | Log level set to: INFO
+2026-03-17 09:05:12 | INFO | Log frequency: 5.0 seconds
+2026-03-17 09:05:12 | INFO | Logging to file: /logs/logger.log
+2026-03-17 09:05:12 | INFO | Log rotation size: 1.0 MB
+2026-03-17 09:05:12 | INFO | System started successfully
+2026-03-17 09:05:12 | INFO | Processing incoming data batch
+2026-03-17 09:05:12 | WARNING | High memory usage detected (85%)
+2026-03-17 09:05:12 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:12 | INFO | Web server started at http://0.0.0.0:8080
+2026-03-17 09:05:17 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:22 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:24 | ERROR | Failed to connect to secondary database
+2026-03-17 09:05:27 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:27 | INFO | Web request: "GET / HTTP/1.1" 200 -
+2026-03-17 09:05:27 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:05:27 | INFO | Web request: "GET /api/config HTTP/1.1" 200 -
+2026-03-17 09:05:28 | INFO | Web request: "GET /favicon.ico HTTP/1.1" 404 -
+2026-03-17 09:05:29 | INFO | Starting automated cleanup routine
+2026-03-17 09:05:32 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:36 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:05:37 | ERROR | Failed to connect to secondary database
+2026-03-17 09:05:37 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:37 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:05:42 | INFO | Data processing completed in 1.2 seconds
+2026-03-17 09:05:42 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:47 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:47 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:05:52 | INFO | Retrying connection in 5 seconds
+2026-03-17 09:05:52 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:57 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:05:57 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:06:02 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:07 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:07 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:06:12 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:14 | WARNING | High memory usage detected (85%)
+2026-03-17 09:06:17 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:17 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:06:22 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:27 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:27 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:06:28 | WARNING | Slow query detected (2.5s execution time)
+2026-03-17 09:06:32 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:37 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:37 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:06:42 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:47 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:47 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:06:52 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:53 | INFO | Starting automated cleanup routine
+2026-03-17 09:06:57 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:06:57 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:02 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:04 | INFO | Starting automated cleanup routine
+2026-03-17 09:07:07 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:07 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:13 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:17 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:18 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:19 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:23 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:23 | INFO | Retrying connection in 5 seconds
+2026-03-17 09:07:27 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:28 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:30 | ERROR | Failed to connect to secondary database
+2026-03-17 09:07:33 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:35 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:35 | INFO | Starting automated cleanup routine
+2026-03-17 09:07:38 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:41 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:43 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:47 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:07:48 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:53 | INFO | Web request: "GET /api/config HTTP/1.1" 200 -
+2026-03-17 09:07:53 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:07:58 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:03 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:03 | INFO | System started successfully
+2026-03-17 09:08:03 | INFO | Web request: "GET / HTTP/1.1" 200 -
+2026-03-17 09:08:03 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:08:03 | INFO | Web request: "GET /api/config HTTP/1.1" 200 -
+2026-03-17 09:08:08 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:13 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:13 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:08:18 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:18 | WARNING | Slow query detected (2.5s execution time)
+2026-03-17 09:08:23 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:23 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:08:26 | WARNING | High memory usage detected (85%)
+2026-03-17 09:08:28 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:33 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:33 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:08:38 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:40 | INFO | System started successfully
+2026-03-17 09:08:43 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:43 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:08:46 | INFO | Successfully processed 1542 records
+2026-03-17 09:08:48 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:52 | INFO | Starting automated cleanup routine
+2026-03-17 09:08:53 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:53 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:08:58 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:08:59 | INFO | Starting automated cleanup routine
+2026-03-17 09:09:03 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:03 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:09:08 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:13 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:13 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:09:17 | INFO | Processing incoming data batch
+2026-03-17 09:09:18 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:23 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:23 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:09:28 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:30 | ERROR | Failed to connect to secondary database
+2026-03-17 09:09:33 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:33 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -
+2026-03-17 09:09:38 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:43 | INFO | Logger service is running as part of our distributed system
+2026-03-17 09:09:43 | INFO | Web request: "GET /api/logs HTTP/1.1" 200 -

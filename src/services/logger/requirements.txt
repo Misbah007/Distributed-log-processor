@@ -1,0 +1,2 @@
+# No external dependencies required for the logger service.
+# Moving forward expand my distributed system
